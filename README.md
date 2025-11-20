@@ -49,3 +49,4 @@ Fill in the required fields:
 2. Input the company's name, e.g., `Google Inc.`
 3. Provide a brief detail about the target company, e.g., `A multinational tech company specializing in internet-related products and services.`
 4. Changed to using PDF file RAG which is should be our resume (ATS) as candidate profile for better cover letter generation and effective generative (less writing!)# ai-cover-letter
+# ai-cover-letter
